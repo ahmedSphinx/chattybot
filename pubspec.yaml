@@ -1,0 +1,39 @@
+name: chattybot
+description: "Personal multi-provider AI chat workspace."
+publish_to: "none"
+
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.9.0
+  sqflite: ^2.4.0
+  path: ^1.9.1
+  flutter_secure_storage: ^9.2.0
+  shared_preferences: ^2.5.3
+  provider: ^6.1.5+1
+  share_plus: ^10.0.0
+  uuid: ^4.6.0
+  path_provider: ^2.1.4
+  file_picker: ^8.0.0
+  flutter_markdown_plus: ^1.0.0
+  # Phase 2 — multimodal input
+  image_picker: ^1.1.0
+  flutter_image_compress: ^2.3.0
+  mime: ^2.0.0
+  # Phase 8 — MCP + Connectors + OAuth
+  url_launcher: ^6.3.0
+  app_links: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
